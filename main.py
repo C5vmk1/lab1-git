@@ -1,41 +1,24 @@
-'''
-Main.py - Super swietny program, ktory mnozy wektory.
-'''
+''' 
 
-import numpy as np 
+  To jest bylejaki program w Pythonie do ilustracji działania Gita. 
 
    
 
-def add(a, b): 
+  Autor: Name 
 
-      return a + b 
+  '''
 
-   
 
-def subtract(a, b): 
+import numpy as np
 
-      return a - b 
 
-   
+if __name__ == '__main__':
+    print("Oto bylejaki program w Pythonie")
 
-def multiply(a, b): 
+    print("który robi niewiadomo co")
 
-      return a * b 
+    a = np.array([1, 2, 3, 4, 5])
 
-   
+    b = np.array([5, 6, 7, 8, 9])
 
-def divide(a, b): 
-
-      return a / b 
-
-   
-
-if __name__ == "__main__": 
-
-      print(add(1, 2)) 
-
-      print(subtract(1, 2)) 
-
-      print(multiply(1, 2)) 
-
-      print(divide(1, 2)) 
+    print(a + b)
